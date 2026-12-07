@@ -783,6 +783,17 @@ hunter_add_version(
     PACKAGE_NAME
     OpenSSL
     VERSION
+    "3.5.7"
+    URL
+    "https://www.openssl.org/source/openssl-3.5.7.tar.gz"
+    SHA1
+    53d331880fbde8e6fe25870d5325a61201f6264d
+)
+
+hunter_add_version(
+    PACKAGE_NAME
+    OpenSSL
+    VERSION
     "3.5.9"
     URL
     "https://www.openssl.org/source/openssl-3.5.9.tar.gz"
@@ -794,11 +805,11 @@ hunter_add_version(
     PACKAGE_NAME
     OpenSSL
     VERSION
-    "3.5.7"
+    "3.5.10"
     URL
-    "https://www.openssl.org/source/openssl-3.5.7.tar.gz"
+    "https://www.openssl.org/source/openssl-3.5.10.tar.gz"
     SHA1
-    53d331880fbde8e6fe25870d5325a61201f6264d
+    ac76a8328b88684130bd89ade4ae30e2627fe0ab
 )
 
 
